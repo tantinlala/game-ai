@@ -109,6 +109,9 @@ class GameAIApp(App):
         
         # Start conversation
         self.chat_widget.start_conversation()
+
+        # Focus the chat input field
+        self.chat_widget.query_one("#input-field").focus()
     
     def action_save_session(self) -> None:
         """Action: Save current session."""
